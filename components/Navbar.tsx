@@ -147,6 +147,41 @@ export default function Navbar() {
                   aditya.ydv707@gmail.com
                 </span>
               </div>
+              <div className="hidden md:flex items-center gap-3">
+  {/* Download CV */}
+  <a
+    href="/Aditya_CV.pdf"
+    download="Aditya_Resume.pdf"
+    className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-pink-soft/40 text-pink-soft text-xs font-mono hover:border-pink-glow hover:bg-pink-soft/10 transition-all duration-300"
+  >
+    <svg
+      width="14"
+      height="14"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+    >
+      <path d="M12 3v12" />
+      <path d="M7 10l5 5 5-5" />
+      <path d="M5 21h14" />
+    </svg>
+    Download CV
+  </a>
+
+  {/* Hire me */}
+  <a
+    href="mailto:aditya.ydv707@gmail.com"
+    className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-purple-dim/60 text-purple-soft text-xs font-mono hover:border-purple-glow hover:bg-purple-dim/10 transition-all duration-300"
+  >
+    <span className="relative flex h-1.5 w-1.5">
+      <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-mint-glow opacity-75" />
+      <span className="relative inline-flex rounded-full h-1.5 w-1.5 bg-mint-glow" />
+    </span>
+    Hire me
+  </a>
+</div>
+              
             </div>
           </motion.div>
         )}
