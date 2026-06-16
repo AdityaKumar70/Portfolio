@@ -1,1 +1,31 @@
-node_modules
+# dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# environment variables
+.env
+.env.local
+.env.development.local
+.env.production.local
+
+# macOS
+.DS_Store
+
+# Vercel
+.vercel/
+
+# build files
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
